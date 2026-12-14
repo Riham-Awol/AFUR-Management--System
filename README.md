@@ -78,3 +78,11 @@ npm run dev                 # -> http://localhost:5180 (proxies /api to :4000)
 2. Environment variable: `VITE_API_URL` = your Render URL, e.g. `https://afur-api.onrender.com`.
 
 That's it — `vercel.json` already handles SPA routing.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
