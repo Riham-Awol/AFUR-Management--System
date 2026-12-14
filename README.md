@@ -1,5 +1,18 @@
+<div align="center">
+
 # AFUR Import PLC — Auto Glass Management System
 
+**Complete shop management for a windshield business: POS, inventory, purchases, expenses, staff, shifts and analytics.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://afur-management-system.vercel.app)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
+
+🔗 **Live:** [afur-management-system.vercel.app](https://afur-management-system.vercel.app)
+
+</div>
+
+---
 Full shop management for a windshield business: POS, inventory, purchases, expenses,
 customers, suppliers, staff, cash-drawer shifts, and analytics.
 
